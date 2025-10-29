@@ -1,0 +1,22 @@
+export const cursos = [
+    {
+        materia: 'Javascript',
+        dificultad: '9',
+        requiere: 'HTML Y CSS'
+    },
+    {
+        materia: 'Typescript',
+        dificultad: '7',
+        requiere: 'Javascript'
+    },
+    {
+        materia: 'Angular',
+        dificultad: '9',
+        requiere: 'HTML, CSS, Javascript y Typescript'
+    }, 
+    {
+        materia: 'React',
+        dificultad: '7',
+        requiere: 'HTML, CSS y Javascript'
+    }, 
+]
